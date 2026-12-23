@@ -102,15 +102,29 @@ def send_card(webhook_url, title, markdown_body, header_template="blue"):
         raise RuntimeError(f"HTTP {e.code}: {err_body}") from e
 
 
+def strip_excerpts(text):
+    """Remove indented '摘录：' lines to keep Feishu cards concise."""
+    kept = []
+    for line in text.splitlines():
+        if line.lstrip().startswith("摘录："):
+            continue
+        kept.append(line)
+    return "\n".join(kept).strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--title", required=True, help="Feishu card title")
     ap.add_argument("--file", required=True, help="Path to Markdown content to send")
+    ap.add_argument("--keep-excerpts", action="store_true", help="Keep '摘录：' lines (omitted by default)")
     ap.add_argument("--dry-run", action="store_true", help="Print card chunks without sending")
     args = ap.parse_args()
 
     with open(args.file, "r", encoding="utf-8") as f:
         content = f.read().strip()
+
+    if not args.keep_excerpts:
+        content = strip_excerpts(content)
 
     chunks = split_markdown_chunks(content)
     if args.dry_run:
