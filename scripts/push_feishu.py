@@ -14,7 +14,7 @@ import urllib.error
 
 
 DEFAULT_ENV_FILE = "/home/antigravity/.feishu_briefing.env"
-MAX_CARD_CHARS = 4600  # Keep well below Feishu interactive card 30KB payload limit
+MAX_CARD_CHARS = 7500  # Fits concise daily briefing in a single card well under Feishu's 30KB limit
 
 
 def load_webhook_url():
