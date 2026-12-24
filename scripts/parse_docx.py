@@ -30,8 +30,8 @@ HARD_EXCLUSION_PATTERNS = [
     (
         "规则1-代销/渠道类公告",
         re.compile(
-            r"(新增|增加|变更|取消).{0,15}(代销|销售机构|一级交易商|流动性服务商|主做市|做市商|申购赎回代办)"
-            r"|提供主?做市服务|开通.{0,10}(定投|定期定额|转换)"
+            r"(新增|增加|变更|取消|调整|终止).{0,20}(代销|销售机构|一级交易商|主?流动性服务商?|主做市|做市商|申购赎回代办)"
+            r"|流动性服务商.{0,8}(公告|终止)|提供主?做市服务|(开通|终止).{0,10}(定投|定期定额|转换)业务|转换转入起始日"
         ),
     ),
     (
@@ -41,7 +41,7 @@ HARD_EXCLUSION_PATTERNS = [
     (
         "规则3-上市/生效/申赎日常公告",
         re.compile(
-            r"上市交易公告书?|上市交易的公告|于\d+月\d+日(在.*)?上市|基金合同生效公告"
+            r"上市交易公告书?|上市交易的公告|上市交易提示性公告|(?:深交所|上交所|北交所)上市交易|于\d+月\d+日(在.*)?上市|基金合同生效公告"
             r"|(开放|暂停|恢复).{0,12}(日常)?申购.{0,6}赎回"
         ),
     ),
@@ -342,12 +342,25 @@ def main():
     for path in args.docx_files:
         rows = read_docx_lines(path)
         fname = os.path.basename(path)
-        if "广发基金每日报告" in fname or any("广发基金每日报告" in r[0] for r in rows[:5]):
+        m_fname_date = re.search(r"(20\d{2})(\d{2})(\d{2})", fname)
+        fname_date = f"{m_fname_date.group(1)}-{m_fname_date.group(2)}-{m_fname_date.group(3)}" if m_fname_date else ""
+        top_text = " ".join(r[0] for r in rows[:10])
+        is_guangfa_fmt = (
+            "广发基金" in fname
+            or "广发基金每日报告" in top_text
+            or "竞争组监测" in top_text
+            or "监管动态" in top_text
+        )
+        if is_guangfa_fmt:
             d, items = parse_guangfa_doc(path, rows)
         else:
             d, items = parse_jianguan_doc(path, rows)
-        if d:
-            report_date = d
+        effective_date = d or fname_date
+        if effective_date:
+            report_date = effective_date
+            for it in items:
+                if not it["date"]:
+                    it["date"] = effective_date
         all_raw.extend(items)
 
     # Load 30-day ledger
