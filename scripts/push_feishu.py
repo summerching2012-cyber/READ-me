@@ -8,6 +8,7 @@ Automatically splits into multiple cards if content is long.
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.request
 import urllib.error
@@ -112,11 +113,58 @@ def strip_excerpts(text):
     return "\n".join(kept).strip()
 
 
+def strip_sentiment(text):
+    """Remove all sentiment ('「舆情」') items and the '三、负面舆情' section from Feishu pushes,
+    and renumber remaining items sequentially."""
+    lines = text.splitlines()
+    out = []
+    in_sentiment_section = False
+    skip_next_excerpt = False
+    seq = 0
+
+    for line in lines:
+        stripped = line.strip()
+        if re.match(r"^(\*\*)?三、负面舆情(\*\*)?$", stripped):
+            in_sentiment_section = True
+            continue
+        if in_sentiment_section:
+            if stripped.startswith("**剔除**") or stripped.startswith("剔除：") or stripped.startswith("**归档**") or stripped.startswith("归档："):
+                in_sentiment_section = False
+            else:
+                continue
+
+        if skip_next_excerpt and stripped.startswith("摘录："):
+            skip_next_excerpt = False
+            continue
+        skip_next_excerpt = False
+
+        if stripped.startswith("「舆情」"):
+            skip_next_excerpt = True
+            continue
+
+        # Update note line if it mentions negative sentiment annotation
+        if "负面舆情不单独检索，仅在入选项识别标注" in line:
+            line = line.replace("负面舆情不单独检索，仅在入选项识别标注", "本飞书推送不含舆情相关内容")
+
+        # Renumber surviving numbered items sequentially
+        m_num = re.match(r"^(\d+)\.\s+(.*)$", line)
+        if m_num:
+            seq += 1
+            line = f"{seq}. {m_num.group(2)}"
+
+        out.append(line)
+
+    # Collapse redundant blank lines
+    cleaned = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    return cleaned
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--title", required=True, help="Feishu card title")
     ap.add_argument("--file", required=True, help="Path to Markdown content to send")
     ap.add_argument("--keep-excerpts", action="store_true", help="Keep '摘录：' lines (omitted by default)")
+    ap.add_argument("--keep-sentiment", action="store_true", help="Keep sentiment items/section (omitted by default)")
     ap.add_argument("--dry-run", action="store_true", help="Print card chunks without sending")
     args = ap.parse_args()
 
@@ -125,6 +173,8 @@ def main():
 
     if not args.keep_excerpts:
         content = strip_excerpts(content)
+    if not args.keep_sentiment:
+        content = strip_sentiment(content)
 
     chunks = split_markdown_chunks(content)
     if args.dry_run:
