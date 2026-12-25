@@ -52,12 +52,14 @@ HARD_EXCLUSION_PATTERNS = [
     (
         "规则5-单产品清盘/终止风险",
         re.compile(
-            r"(单产品|旗下.{2,25}(基金|ETF|LOF)).{0,12}(清盘|终止上市|基金合同终止|触发终止|净值连续低于5000万|资产净值低于)"
+            r"(?:资产)?净值连续低于\s*5000\s*万"
+            r"|(单产品|旗下.{2,25}(基金|ETF|LOF)).{0,12}(清盘|终止上市|基金合同终止|触发终止|资产净值低于)"
         ),
     ),
 ]
 
-# Exceptions to rule 5: industry-wide liquidation statistics or regulatory liquidation rules
+# Exceptions: industry-wide statistics or regulatory system documents
+RULE2_EXCEPTION = re.compile(r"年内\d+只基金提前结募|多只基金提前结募")
 RULE5_EXCEPTION = re.compile(r"清盘机制|清盘制度|批量清盘|清盘数|洗牌|清盘预警.{0,6}(家|只)")
 
 SENTIMENT_KEYWORDS = re.compile(
@@ -324,6 +326,8 @@ def check_exclusion(item):
             return False, keep_name
     for rule_name, pat in HARD_EXCLUSION_PATTERNS:
         if pat.search(haystack):
+            if rule_name.startswith("规则2") and RULE2_EXCEPTION.search(haystack):
+                continue
             if rule_name.startswith("规则5") and RULE5_EXCEPTION.search(haystack):
                 continue
             return True, rule_name

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-24 02:10:08",
+  "updated_at": "2026-12-25 02:17:55",
   "items": [
     {
       "pushed_date": "2026-12-23",
@@ -485,6 +485,204 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzY4MzQzMzc5Mw==&mid=2247485147&idx=1&sn=0f82fa663e68ceaba28df5acdcef2573",
       "norm_url": "https://mp.weixin.qq.com/s?__biz=MzY4MzQzMzc5Mw==&mid=2247485147&idx=1&sn=0f82fa663e68ceaba28df5acdcef2573",
       "is_sentiment": true
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-24",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "中国人民银行",
+      "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDAwMDExMA==&mid=2247582211&idx=1&sn=a871cc558605202113696cd50b1767d9",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDAwMDExMA==&mid=2247582211&idx=1&sn=a871cc558605202113696cd50b1767d9",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "中证金牛座",
+      "title": "持续推进市场高质量发展，上交所进一步优化REITs发行交易机制",
+      "url": "http://jnzstatic.cs.com.cn/zzb/htmlInfo/141644.html",
+      "norm_url": "http://jnzstatic.cs.com.cn/zzb/htmlInfo/141644.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "券商中国",
+      "title": "强制考试！香港收紧虚拟资产从业资质要求",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292423&idx=2&sn=c368cb360959bd2c7fdadab831c556d7",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292423&idx=2&sn=c368cb360959bd2c7fdadab831c556d7",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "界面新闻",
+      "title": "【独家】香港金管局：正与业界制订全新“网络韧性测试框架”，为银行提供系统性测试方法",
+      "url": "https://www.jiemian.com/article/15486644.html",
+      "norm_url": "https://www.jiemian.com/article/15486644.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "中国证券投资基金业协会",
+      "title": "协会召开公募基金养老金业务专业委员会换届会议",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIwODIyMw==&mid=2651882013&idx=1&sn=22720663c94a83bffe558b6c5a09b1bb",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIwODIyMw==&mid=2651882013&idx=1&sn=22720663c94a83bffe558b6c5a09b1bb",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-24",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "证券日报",
+      "title": "中国人民银行：11月末债券市场托管余额213.9万亿元",
+      "url": "https://www.cs.com.cn/xwzx/01/2026/12/24/detail_2026122410061693.html",
+      "norm_url": "https://www.cs.com.cn/xwzx/01/2026/12/24/detail_2026122410061693.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "灵鲤财观",
+      "title": "李一梅出招，AI短剧破圈，华夏基金玩出新顶流",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwMjI3OTQ4Mg==&mid=2247485717&idx=1&sn=1eff6269c91e9bf3ed33c09901fc3b39",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzcwMjI3OTQ4Mg==&mid=2247485717&idx=1&sn=1eff6269c91e9bf3ed33c09901fc3b39",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "机构研究",
+      "title": "“线下快闪”流行！40万亿基金圈被逼出一条生路",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1MjE3ODgxMA==&mid=2247493226&idx=1&sn=e91bb88b78c81c3c450ca7b00c0b2fe4",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzU1MjE3ODgxMA==&mid=2247493226&idx=1&sn=e91bb88b78c81c3c450ca7b00c0b2fe4",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-24",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "新华财经",
+      "title": "易方达财富陈彤：从“产品”向“账户”进化 探索养老投顾中国路径",
+      "url": "https://www.cnfin.com/cmjj-lb/detail/20261224/4513268_1.html",
+      "norm_url": "https://www.cnfin.com/cmjj-lb/detail/20261224/4513268_1.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "天弘基金",
+      "title": "天弘红利家族联盟5，全球首映！",
+      "url": "https://www.toutiao.com/i7722794138253165091/",
+      "norm_url": "https://www.toutiao.com/i7722794138253165091/",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "互金平台变动",
+      "bucket": "主推",
+      "source": "中证金牛座",
+      "title": "头部公募基金喊出“AI MAX”，华夏基金首席运营官王德英：科技部门要创造自己的“阿尔法”",
+      "url": "http://jnzstatic.cs.com.cn/zzb/htmlInfo/141655.html",
+      "norm_url": "http://jnzstatic.cs.com.cn/zzb/htmlInfo/141655.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "互金平台变动",
+      "bucket": "主推",
+      "source": "天弘基金",
+      "title": "这个冬天的第一袋福栗，我们全包了！",
+      "url": "https://www.xiaohongshu.com/discovery/item/6b2cb48200000000040271f0?app_platform=Google&app_version=8.8&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=YBMefSfsr1g2tLrk4-eDF7VmE-tHO47556orYR040KO_c=&author_share=1&xhsshare=1&apptime=1795363650&share_id=6abde9ed5d576667bcf5102173e415a9",
+      "norm_url": "https://www.xiaohongshu.com/discovery/item/6b2cb48200000000040271f0",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "财联社",
+      "title": "扩容百只之际，公募REITs发行交易再优化，REITs ETF再被提及",
+      "url": "https://www.cls.cn/detail/2572191",
+      "norm_url": "https://www.cls.cn/detail/2572191",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "第一财经",
+      "title": "首批主动ETF满月：总规模缩水四成半数破净，怎么才能守住超额",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661865158&idx=2&sn=3d8472820680faec720dce62baaf63eb",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661865158&idx=2&sn=3d8472820680faec720dce62baaf63eb",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "中国基金报",
+      "title": "ETF持续扩容！多家机构年内布局首只产品",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656432638&idx=2&sn=b24e807601c2f0412b5460f9b2c94c23",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656432638&idx=2&sn=b24e807601c2f0412b5460f9b2c94c23",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-24",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "21世纪经济报道",
+      "title": "2026基金发行图鉴：数量创次高，1.11万亿份结构生变",
+      "url": "https://www.21jingji.com/article/20261224/herald/c8fbb5ca899d3c6455bb0f59b3290aef.html",
+      "norm_url": "https://www.21jingji.com/article/20261224/herald/c8fbb5ca899d3c6455bb0f59b3290aef.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "华夏基金香港",
+      "title": "2026战略业务前瞻布局,产品创新引领市场",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMjU1Mzg1OQ==&mid=2247490266&idx=1&sn=fe1b5656dbdacb31aa597fdc6b8c77fd",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzIyMjU1Mzg1OQ==&mid=2247490266&idx=1&sn=fe1b5656dbdacb31aa597fdc6b8c77fd",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-25",
+      "pub_date": "2026-12-25",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "中国证券报",
+      "title": "新年“首基”，蓄势待发",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzMwNjM0MA==&mid=2651380778&idx=2&sn=aa345b1db7826de8e97e4a97893b465f",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MjM5MzMwNjM0MA==&mid=2651380778&idx=2&sn=aa345b1db7826de8e97e4a97893b465f",
+      "is_sentiment": false
     }
   ]
 }
