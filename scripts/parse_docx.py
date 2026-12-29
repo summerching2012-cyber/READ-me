@@ -42,7 +42,8 @@ HARD_EXCLUSION_PATTERNS = [
         "规则3-上市/生效/申赎日常公告",
         re.compile(
             r"上市交易公告书?|上市交易的公告|上市交易提示性公告|(?:深交所|上交所|北交所)上市交易|(?:于|）|\))\d{1,2}月\d{1,2}日(?:在.*)?上市|基金合同生效公告"
-            r"|(开放|暂停|恢复).{0,12}(日常)?申购.{0,6}赎回"
+            r"|(开放|暂停|恢复).{0,12}(日常)?申购.{0,12}(赎回|转换|定期定额)"
+            r"|开放日常申赎"
         ),
     ),
     (
@@ -53,7 +54,7 @@ HARD_EXCLUSION_PATTERNS = [
         "规则5-单产品清盘/终止风险",
         re.compile(
             r"(?:资产)?净值连续低于\s*5000\s*万"
-            r"|基金合同终止|可能触发(?:基金)?合同终止|触发清盘|终止上市|基金清盘风险"
+            r"|基金合同终止|可能触发(?:基金)?合同终止|触发清盘|终止上市|基金清盘风险|基金清算公告|产品终清盘|亲管产品.*清盘|管到清盘|混合基金清盘"
             r"|(单产品|旗下.{2,25}(基金|ETF|LOF)).{0,12}(清盘|终止上市|基金合同终止|触发终止|资产净值低于)"
         ),
     ),
@@ -164,11 +165,15 @@ def infer_date(url, text, default_date):
         if m:
             y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
             if 1 <= mo <= 12 and 1 <= d <= 31:
-                return f"{y:04d}-{mo:02d}-{d:02d}"
-    # Check explicit date in text like 2026年12月22日 or 12月22日
+                cand = f"{y:04d}-{mo:02d}-{d:02d}"
+                if not default_date or cand <= default_date:
+                    return cand
+    # Check explicit date in text like 2026年12月22日 (ignore future effective dates)
     m = re.search(r"(20\d{2})年(\d{1,2})月(\d{1,2})日", text or "")
     if m:
-        return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        cand = f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        if not default_date or cand <= default_date:
+            return cand
     return default_date
 
 
@@ -319,11 +324,11 @@ def parse_guangfa_doc(path, rows):
 
 
 def check_exclusion(item):
-    haystack = f"{item['title']} {item['summary']}"
+    clean_sum = re.sub(r"资料来源[：:][^【\n]+", "", item["summary"])
+    haystack = f"{item['title']} {clean_sum}"
     # Check explicit keeps first
     for keep_name, pat in EXPLICIT_KEEP_PATTERNS:
         if pat.search(haystack):
-            # Special case: if it's a fund manager/executive change vs pure management fee adjustment
             return False, keep_name
     for rule_name, pat in HARD_EXCLUSION_PATTERNS:
         if pat.search(haystack):

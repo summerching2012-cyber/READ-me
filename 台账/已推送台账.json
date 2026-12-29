@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-28 02:21:24",
+  "updated_at": "2026-12-29 02:06:42",
   "items": [
     {
       "pushed_date": "2026-12-23",
@@ -891,6 +891,204 @@
       "title": "基本面与AI双轮驱动 富国沪深300指数量化增强12月25日发行",
       "url": "https://www.p5w.net/roll/fund/202612/t20261225_6528953.htm",
       "norm_url": "https://www.p5w.net/roll/fund/202612/t20261225_6528953.htm",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "中国基金报",
+      "title": "金融法草案三审稿进一步规范金融产品营销行为",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656433235&idx=1&sn=7ae0ee124390fdd10f77b5ae0cee4438",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656433235&idx=1&sn=7ae0ee124390fdd10f77b5ae0cee4438",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "证券时报",
+      "title": "中国人民银行法修改拟明确宏观审慎管理目标",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDEzMTAwMA==&mid=2652712031&idx=1&sn=a541bc7f0f309185a5e3b461f6b39f39",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MjM5NDEzMTAwMA==&mid=2652712031&idx=1&sn=a541bc7f0f309185a5e3b461f6b39f39",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "券商中国",
+      "title": "新规落地，模式改写！十大关键词复盘2026期货业：分化、转型、加速出海",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292721&idx=2&sn=3397418ac7580e913cc52fc7f570b988",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292721&idx=2&sn=3397418ac7580e913cc52fc7f570b988",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "中国基金报",
+      "title": "新规倒计时！又有一大批基金扎堆修订合同",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656433364&idx=2&sn=e4efcddcf98091495e1a2ad2e5091e7c",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656433364&idx=2&sn=e4efcddcf98091495e1a2ad2e5091e7c",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "财中社",
+      "title": "广发现金增利货币下调管理费费率至0.25%",
+      "url": "https://m.caizhongshe.cn/article-7543165190499136979.html",
+      "norm_url": "https://m.caizhongshe.cn/article-7543165190499136979.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "监管政策",
+      "bucket": "主推",
+      "source": "中证金牛座",
+      "title": "中证协：积极参与债券市场法制建设 压实中介机构履职责任",
+      "url": "http://jnzstatic.cs.com.cn/zzb/htmlInfo/141853.html",
+      "norm_url": "http://jnzstatic.cs.com.cn/zzb/htmlInfo/141853.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "财联社",
+      "title": "公募招标见“自媒体投放”，9·30新规后费用投给了谁？",
+      "url": "https://c.m.163.com/news/a/LF8K7BNL05198CJN.html",
+      "norm_url": "https://c.m.163.com/news/a/LF8K7BNL05198CJN.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "易方达基金",
+      "title": "“建行严选”焕新升级，易方达基金专业陪伴筑优",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzkwNTM2MQ==&mid=2651711424&idx=1&sn=f903fa5dba0136e06b42085cb10c5972",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MjM5MzkwNTM2MQ==&mid=2651711424&idx=1&sn=f903fa5dba0136e06b42085cb10c5972",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "理财周刊",
+      "title": "2026年第二届上海市金融行业职工技能邀请赛暨天弘基金杯·第二十二届上海十佳理财之星颁奖典礼",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwNzMxNDIxOQ==&mid=2247511646&idx=2&sn=2460ae4af739244fde155f8f4041a0d2",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzkwNzMxNDIxOQ==&mid=2247511646&idx=2&sn=2460ae4af739244fde155f8f4041a0d2",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "同业营销与产品案例",
+      "bucket": "主推",
+      "source": "21世纪经济报道",
+      "title": "从垫底到领跑，只要一个月！价值主动ETF招商（581080） “逆袭”的密码是什么？",
+      "url": "https://www.163.com/dy/article/LF88HACA05199NPP.html",
+      "norm_url": "https://www.163.com/dy/article/LF88HACA05199NPP.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "互金平台变动",
+      "bucket": "主推",
+      "source": "广发微管家",
+      "title": "养老钱怎么管理？来ima，问广发！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxODIxNTE2NQ==&mid=2653090887&idx=1&sn=3c0796972d8cdeeb9da41fe95b07880e",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzAxODIxNTE2NQ==&mid=2653090887&idx=1&sn=3c0796972d8cdeeb9da41fe95b07880e",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "互金平台变动",
+      "bucket": "主推",
+      "source": "财视",
+      "title": "洞察 | 管理费按六成、客户维护费归零：T类份额1月1日起接棒，代销的“尾佣”还能收多久？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNjA0Mjk0Nw==&mid=2247585350&idx=1&sn=abe89fad84908b495281e5bd8a3913d1",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzAxNjA0Mjk0Nw==&mid=2247585350&idx=1&sn=abe89fad84908b495281e5bd8a3913d1",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "财中社",
+      "title": "广发基金旗下153只基金增设T类份额并修订基金合同",
+      "url": "https://m.caizhongshe.cn/article-7543255426893805185.html",
+      "norm_url": "https://m.caizhongshe.cn/article-7543255426893805185.html",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "中伦视界",
+      "title": "中伦助力华夏股权携手华润有巢成功设立租赁住房Pre-REITs基金",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODI5MzI0NA==&mid=2651752929&idx=4&sn=29e7b5e03f4e8600bd9a6667f1d22cf3",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MjM5ODI5MzI0NA==&mid=2651752929&idx=4&sn=29e7b5e03f4e8600bd9a6667f1d22cf3",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "财联社",
+      "title": "南方慧嘉多元配置3个月持有混合（ETF-FOF）正式发行 打造人民币全球多资产配置工具",
+      "url": "https://www.cls.cn/detail/2574149",
+      "norm_url": "https://www.cls.cn/detail/2574149",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "上海证券报",
+      "title": "稳市机制持续发力 本轮借道ETF入市资金已逾万亿",
+      "url": "http://paper.cnstock.com/html/2026-12/29/content_2307667.htm",
+      "norm_url": "http://paper.cnstock.com/html/2026-12/29/content_2307667.htm",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-29",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "一地基毛",
+      "title": "今日必读｜净值翻倍也清盘：年内375只基金谢幕，超三成撞上“三年之约”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjI3NTUxNA==&mid=2247636923&idx=2&sn=b91eb39951ebf1d786c6f13dbf98d44c",
+      "norm_url": "https://mp.weixin.qq.com/s?__biz=MzUxNjI3NTUxNA==&mid=2247636923&idx=2&sn=b91eb39951ebf1d786c6f13dbf98d44c",
+      "is_sentiment": false
+    },
+    {
+      "pushed_date": "2026-12-29",
+      "pub_date": "2026-12-28",
+      "section": "公募创新产品",
+      "bucket": "主推",
+      "source": "21世纪经济报道",
+      "title": "2026公募基金经理变局：755人进、444人退，名将频动",
+      "url": "https://www.21jingji.com/article/20261228/herald/26a07bdb926473311d14af722c69ef95.html",
+      "norm_url": "https://www.21jingji.com/article/20261228/herald/26a07bdb926473311d14af722c69ef95.html",
       "is_sentiment": false
     }
   ]
